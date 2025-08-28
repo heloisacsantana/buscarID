@@ -1,0 +1,172 @@
+body{
+    margin: 0;
+}
+
+header {
+    background-color: #3070c5;
+    height: 50px;
+    padding-top: 25px;   
+}/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #eaf6ff; /* azul bem clarinho */
+    color: #2a3b4c; /* azul acinzentado suave */
+    padding: 30px 20px;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #d3ecff;
+    padding: 15px 0;
+    border-bottom: 1px solid #b3d9f2;
+    box-shadow: 0 2px 6px rgba(0, 96, 170, 0.1);
+    margin-bottom: 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #336699;
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #1a4d80;
+}
+
+/* Container principal */
+center {
+    background-color: #ffffff;
+    padding: 40px 30px;
+    border-radius: 12px;
+    border: 1px solid #cce7f6;
+    max-width: 600px;
+    margin: 0 auto;
+    box-shadow: 0 8px 16px rgba(0, 96, 170, 0.05);
+}
+
+/* Título */
+h1 {
+    color: #336699;
+    font-size: 24px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* Campo de busca */
+input[type="number"] {
+    padding: 12px;
+    width: 80%;
+    border: 1px solid #bcdff5;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    margin-top: 20px;
+    color: #336699;
+    background-color: #f5fbff;
+}
+
+input::placeholder {
+    color: #7aaac4;
+}
+
+/* Botão */
+button {
+    margin-top: 20px;
+    padding: 10px 22px;
+    background-color: #66b3ff;
+    border: none;
+    border-radius: 8px;
+    color: rgb(14, 111, 248);
+    font-weight: 500;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #4a9ed8;
+}
+
+/* Estilo dos resultados */
+#imagem {
+    margin-bottom: 15px;
+}
+
+#imagem img {
+    border-radius: 10px;
+    border: 2px solid #cceeff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+#nome,
+#sobrenome,
+#cidade,
+#pais,
+#telefone,
+#email {
+    font-size: 18px;
+    margin: 6px 0;
+    color: #2a3b4c;
+}
+
+/* Link */
+#link a {
+    display: inline-block;
+    margin-top: 12px;
+    text-decoration: none;
+    background-color: #3399ff;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+#link a:hover {
+    background-color: #1a80cc;
+}
+
+/* Mensagem de erro */
+#erro {
+    margin-top: 20px;
+    color: #cc0000;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+nav a {
+    color: aliceblue;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+}
+
+nav a:hover{
+    color: lightblue;
+}
+
+#erro{
+    color: red;
+    font-family: Arial, Helvetica, sans-serif;
+}
